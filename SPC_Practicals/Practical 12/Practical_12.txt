@@ -1,0 +1,21 @@
+Experiment No. 12: Armstrong number using for loop
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To create a program to check whether a number is Armstrong or not using a for loop.
+
+CONCEPT USED:
+A for loop combines initialisation, condition and update in one line. The % operator extracts the last digit, and / removes it from the number.
+
+EXPLANATION:
+An Armstrong number is a number that is equal to the sum of its digits, each raised to the power of the number of digits (for example 153 = 1^3 + 5^3 + 3^3). The program counts the digits, extracts each digit using % and / inside for loops, and compares the sum with the number.
+
+FILES:
+Practical_12.c    - C source code
+Practical_12.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter a number: 153
+153 is an Armstrong number.

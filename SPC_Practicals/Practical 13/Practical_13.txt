@@ -1,0 +1,22 @@
+Experiment No. 13: Count digits and reverse of a number
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To create a program to count the digits in a number and then print the reverse of the number also.
+
+CONCEPT USED:
+Digits are processed one at a time using a loop. Each pass takes the last digit with % 10, increases a count and appends the digit to the reverse.
+
+EXPLANATION:
+The last digit of a number is obtained with the % 10 operator and removed with / 10. Repeating this in a while loop counts the digits and, by building rev = rev * 10 + digit, creates the reverse of the number.
+
+FILES:
+Practical_13.c    - C source code
+Practical_13.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter a number: 12345
+Number of digits in 12345 = 5
+Reverse of 12345 = 54321

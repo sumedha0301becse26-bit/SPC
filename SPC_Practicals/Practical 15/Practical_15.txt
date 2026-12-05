@@ -1,0 +1,23 @@
+Experiment No. 15: Switch case: vowel/consonant and sign of number
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write programs using the switch case statement: (i) to check whether an input alphabet is a vowel or consonant, (ii) to check whether a number is positive, negative or zero.
+
+CONCEPT USED:
+switch-case selects a block according to the value of an expression. break ends a case, shared labels fall through, and default handles other values.
+
+EXPLANATION:
+A switch statement compares a variable with the case labels. Cases without a break fall through to the next case, so several labels can share one block. The program checks whether a letter is a vowel or consonant and whether a number is positive, negative or zero.
+
+FILES:
+Practical_15.c    - C source code
+Practical_15.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter an alphabet: E
+E is a Vowel
+Enter a number: -25
+-25 is Negative

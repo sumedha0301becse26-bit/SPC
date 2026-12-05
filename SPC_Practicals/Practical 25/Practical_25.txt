@@ -1,0 +1,32 @@
+Experiment No. 25: Transpose of a matrix
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To use the array concept to find the transpose of a matrix.
+
+CONCEPT USED:
+Transposing swaps the rows and columns of a matrix. Nested loops copy the element at position [i][j] to position [j][i] in another array.
+
+EXPLANATION:
+The transpose of a matrix is obtained by interchanging its rows and columns, so the element a[i][j] becomes t[j][i]. A matrix of order r x c becomes a matrix of order c x r.
+
+FILES:
+Practical_25.c    - C source code
+Practical_25.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter rows and columns: 2 3
+Enter the elements of the matrix:
+1 2 3
+4 5 6
+
+Original matrix:
+   1   2   3
+   4   5   6
+
+Transpose of the matrix:
+   1   4
+   2   5
+   3   6

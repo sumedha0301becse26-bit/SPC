@@ -1,0 +1,25 @@
+Experiment No. 20: User-defined functions: factorial, prime, swap
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+CONCEPT USED:
+Recursion occurs when a function calls itself until a base case is met. Call by reference passes addresses, so a function can change the originals.
+
+EXPLANATION:
+A function is defined once and called whenever needed. factorial() calls itself (recursion), isPrime() returns whether a number is prime, and swap() receives the addresses of two variables (call by reference) so that their values are actually interchanged in main().
+
+FILES:
+Practical_20.c    - C source code
+Practical_20.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter a number for factorial: 5
+Factorial of 5 = 120
+Enter a number to check prime: 17
+17 is Prime
+Enter two numbers to swap: 10 20
+After swapping: a = 20, b = 10

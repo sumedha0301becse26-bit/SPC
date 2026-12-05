@@ -1,0 +1,20 @@
+Experiment No. 2: Hello, C! program with comments
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write a simple C program to print "Hello, C!" on the screen, include comments, experiment with the main() function and basic syntax, and compile and run the program.
+
+CONCEPT USED:
+Every C program begins execution at main(). The printf() function displays output, while comments describe the code and are ignored by the compiler.
+
+EXPLANATION:
+Every C program starts executing from the main() function. Comments are ignored by the compiler and are written using // for a single line or /* */ for several lines. The program prints a message using printf() and ends with return 0.
+
+FILES:
+Practical_2.c    - C source code
+Practical_2.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Hello, C!

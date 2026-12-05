@@ -1,0 +1,34 @@
+Experiment No. 16: Star patterns (a) and (b)
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write a program to print the following patterns: (a) left-aligned triangle of stars and (b) right-aligned triangle of stars, each of 6 rows.
+
+CONCEPT USED:
+In nested loops, the inner loop runs completely for each pass of the outer loop. This lets us control the rows, spaces and symbols of a pattern.
+
+EXPLANATION:
+Patterns are printed using nested loops, where the outer loop controls the rows and the inner loop controls the columns. Pattern (a) prints i stars in row i, and pattern (b) first prints n - i spaces so that the stars are aligned to the right.
+
+FILES:
+Practical_16.c    - C source code
+Practical_16.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Pattern (a):
+*
+**
+***
+****
+*****
+******
+
+Pattern (b):
+     *
+    **
+   ***
+  ****
+ *****
+******

@@ -1,0 +1,36 @@
+Experiment No. 6: Data types, modifiers and sizeof()
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+CONCEPT USED:
+Data types set the kind and size of values stored. Modifiers such as short, long and unsigned change the range, and sizeof gives the size in bytes.
+
+EXPLANATION:
+Data types such as char, int, float and double decide how much memory a variable uses. Modifiers like short, long and unsigned change the size or range of a type. The sizeof operator returns the size in bytes, and the program also performs basic arithmetic operations.
+
+FILES:
+Practical_6.c    - C source code
+Practical_6.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+char          : 1 byte
+short int     : 2 bytes
+int           : 4 bytes
+unsigned int  : 4 bytes
+long int      : 8 bytes
+long long     : 8 bytes
+float         : 4 bytes
+double        : 8 bytes
+long double   : 16 bytes
+
+Arithmetic operations on a = 20, b = 6
+a + b = 26
+a - b = 14
+a * b = 120
+a / b = 3
+a % b = 2
+(sizes depend on compiler/platform)

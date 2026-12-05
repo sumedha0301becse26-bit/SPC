@@ -1,0 +1,24 @@
+Experiment No. 3: Macros and preprocessor directives
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in the code.
+
+CONCEPT USED:
+Preprocessor directives run before compilation. #include adds header files, and #define creates constants and macros that are replaced as text.
+
+EXPLANATION:
+Preprocessor directives begin with # and are processed before compilation. #define creates symbolic constants and function-like macros, which are replaced by their values wherever they are used, while #include adds the header file stdio.h. Comments do not affect the output of the program.
+
+FILES:
+Practical_3.c    - C source code
+Practical_3.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Value of PI     = 3.14159
+Value of MAX    = 100
+Radius          = 5.0
+Area of circle  = 78.54
+Square of 12    = 144

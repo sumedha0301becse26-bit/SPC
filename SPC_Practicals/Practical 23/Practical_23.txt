@@ -1,0 +1,22 @@
+Experiment No. 23: Find all duplicates in an array
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To practice a program in which an array of integers is given, find all duplicates in the array.
+
+CONCEPT USED:
+Duplicates are found by comparing each array element with those after it. A second array records visited positions so no value is counted twice.
+
+EXPLANATION:
+To find duplicates, every element is compared with the elements after it. The visited array marks the elements that are already counted so that each duplicate value is displayed only once along with the number of times it occurs.
+
+FILES:
+Practical_23.c    - C source code
+Practical_23.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter number of elements: 8
+Enter 8 elements: 4 2 7 4 9 2 4 1
+Duplicate elements: 4 (3 times)  2 (2 times)

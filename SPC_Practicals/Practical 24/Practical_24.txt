@@ -1,0 +1,32 @@
+Experiment No. 24: Multiplication of two matrices
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To create a program to multiply two matrices using multi-dimensional arrays.
+
+CONCEPT USED:
+Matrices are stored as two-dimensional arrays. Three nested loops multiply each row of the first matrix with each column of the second.
+
+EXPLANATION:
+Two matrices are multiplied using three nested loops: C[i][j] is the sum of A[i][k] * B[k][j] for all k. The number of columns of the first matrix must be equal to the number of rows of the second matrix. Here two 3 x 3 matrices are multiplied.
+
+FILES:
+Practical_24.c    - C source code
+Practical_24.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter elements of matrix A (3x3):
+1 2 3
+4 5 6
+7 8 9
+Enter elements of matrix B (3x3):
+1 0 0
+0 1 0
+0 0 1
+
+Product of A and B:
+    1    2    3
+    4    5    6
+    7    8    9

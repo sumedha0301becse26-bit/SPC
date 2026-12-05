@@ -1,0 +1,23 @@
+Experiment No. 27: Add two distances in inch and feet using structures
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To create a program to add two distances in inch and feet using the concept of structures.
+
+CONCEPT USED:
+Structures keep related measurements together. Corresponding members are added separately, and inches of 12 or more are carried over into feet.
+
+EXPLANATION:
+A structure Distance with the members feet and inch is used to store a length. The two distances are added member by member, and if the inches become 12 or more, 12 inches are converted into 1 foot.
+
+FILES:
+Practical_27.c    - C source code
+Practical_27.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter feet and inch of first distance: 5 8.5
+Enter feet and inch of second distance: 3 6.5
+
+Sum = 9 feet 3.0 inch

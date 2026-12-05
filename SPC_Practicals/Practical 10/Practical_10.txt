@@ -1,0 +1,22 @@
+Experiment No. 10: Grade calculator using if-else and switch
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+CONCEPT USED:
+Decision statements control which code runs. An else-if ladder checks ranges in order, while switch-case matches a value against fixed labels.
+
+EXPLANATION:
+An if-else-if ladder tests conditions one after another and runs the block of the first true condition. A switch statement selects one of many cases by comparing a value. The program finds the grade from the marks using the ladder and displays the remark using switch.
+
+FILES:
+Practical_10.c    - C source code
+Practical_10.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter marks (0-100): 82
+Marks = 82, Grade = B
+Remarks: Very Good

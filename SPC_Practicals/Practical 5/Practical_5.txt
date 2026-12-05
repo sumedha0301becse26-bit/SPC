@@ -1,0 +1,27 @@
+Experiment No. 5: Variables, constants and naming conventions
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To declare variables of different types (int, float, char) and constants, assign values and print them. Experiment with naming conventions and scope.
+
+CONCEPT USED:
+Variables can change during execution, but constants cannot. Meaningful names improve readability, and scope decides where a name can be used.
+
+EXPLANATION:
+A variable is a named memory location whose type decides the kind of value it stores, and a constant is a value that cannot change. Names must start with a letter or underscore and cannot be keywords. A variable declared inside a block is local to that block, while a global variable can be used anywhere in the file.
+
+FILES:
+Practical_5.c    - C source code
+Practical_5.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+College     : Chitkara University
+Age         : 18
+Average     : 87.67
+Grade       : A
+Max Marks   : 100
+Global Var  : 50
+Inner scope age : 25
+Outer scope age : 18

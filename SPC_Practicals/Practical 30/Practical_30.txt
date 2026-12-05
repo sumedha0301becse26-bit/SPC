@@ -1,0 +1,44 @@
+Experiment No. 30: Menu driven program using string functions
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+CONCEPT USED:
+Strings are character arrays ending in a null character. string.h provides functions to process them, and a do-while loop with switch builds the menu.
+
+EXPLANATION:
+The string.h header provides functions such as strlen() for the length, strcat() for joining, strcpy() for copying and strcmp() for comparing strings. Since strrev() is not part of standard C, a reverse() function is written. The menu is repeated in a do-while loop until the user selects Exit.
+
+FILES:
+Practical_30.c    - C source code
+Practical_30.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+1.len 2.cat 3.cpy 4.cmp 5.rev 6.Exit
+Enter your choice: 1
+Enter string 1: Programming
+Length = 11
+1.len 2.cat 3.cpy 4.cmp 5.rev 6.Exit
+Enter your choice: 2
+Enter string 1: Hello
+Enter string 2: World
+Result = HelloWorld
+1.len 2.cat 3.cpy 4.cmp 5.rev 6.Exit
+Enter your choice: 3
+Enter string 1: Structured
+Copied = Structured
+1.len 2.cat 3.cpy 4.cmp 5.rev 6.Exit
+Enter your choice: 4
+Enter string 1: apple
+Enter string 2: banana
+strcmp = -1
+1.len 2.cat 3.cpy 4.cmp 5.rev 6.Exit
+Enter your choice: 5
+Enter string 1: Chitkara
+Reversed = araktihC
+1.len 2.cat 3.cpy 4.cmp 5.rev 6.Exit
+Enter your choice: 6
+Exiting...

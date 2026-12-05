@@ -1,0 +1,29 @@
+Experiment No. 4: User input and formatted output
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write a C program to take user input of name, age and marks in three subjects, and print the details in a formatted way.
+
+CONCEPT USED:
+Variables hold input data of a particular type. scanf() reads values into their addresses, and format specifiers control how printf() shows them.
+
+EXPLANATION:
+The scanf() function reads values entered by the user and stores them in variables, and printf() displays them using format specifiers such as %d for int, %f for float and %s for strings. The program reads the name, age and marks in three subjects and prints the details along with the total and percentage.
+
+FILES:
+Practical_4.c    - C source code
+Practical_4.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter name : Sumedha Thakur
+Enter age : 18
+Enter marks in three subjects : 85 90 88
+
+------ STUDENT DETAILS ------
+Name       : Sumedha Thakur
+Age        : 18
+Marks      : 85.0, 90.0, 88.0
+Total      : 263.0 / 300
+Percentage : 87.67 %

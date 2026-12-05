@@ -1,0 +1,23 @@
+Experiment No. 19: Prime numbers between intervals using function
+Subject : Structured Programming Concepts (26CSE0105)
+Student : Sumedha Thakur | Roll No. 2610990301 | Group G10 | BE (CSE) 1st Sem
+Submitted To : Mr. Sunil Gupta, Chitkara University, Punjab
+
+AIM:
+To write a program to display prime numbers between intervals using a function.
+
+CONCEPT USED:
+Functions divide a program into reusable blocks. A function can take parameters and return a result, such as whether a given number is prime.
+
+EXPLANATION:
+A user-defined function groups a block of code under a name and can be called many times. The function isPrime() returns 1 if a number is prime and 0 otherwise. The program calls it for every number between the given limits and prints the prime numbers.
+
+FILES:
+Practical_19.c    - C source code
+Practical_19.html - source code with sample output (open in browser)
+
+SAMPLE OUTPUT:
+Enter lower limit: 10
+Enter upper limit: 50
+Prime numbers between 10 and 50 are:
+11 13 17 19 23 29 31 37 41 43 47
